@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(180deg, #7e97ac 0%, #002749 90%);
+  color: #222;
+}
+
+.dashboard {
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+  align-items: start;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 8px 0;
+  font-size: 24px;
+}
+
+.header button {
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.skeleton {
+  height: 200px;
+  background: #e0e0e0;
+  animation: clignote 1s infinite alternate;
+}
+
+@keyframes clignote {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.4;
+  }
+}
+
+.panel {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  min-width: 0;
+}
+
+.panel h2 {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+.scene {
+  color: darkorange;
+  font-weight: bold;
+}
+
+.concerts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.concert {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  aspect-ratio: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.concert h3 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.concert p {
+  margin: 8px 0;
+}
+
+@media (max-width: 500px) {
+  .concerts {
+    grid-template-columns: 1fr;
+  }
+}
+
+.concert button {
+  padding: 20px 16px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.favori {
+  background: green;
+  color: white;
+}
+
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filtres input,
+.filtres select,
+.filtres button {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.filtres input {
+  flex: 1;
+}
